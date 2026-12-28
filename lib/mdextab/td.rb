@@ -22,7 +22,7 @@ module Mdextab
     def add(content, condense)
       if condense
         if @content
-          if @contnet.match?(/^\s*$/)
+          if @content.match?(/^\s*$/)
             @content = content.to_s
           else
             @content += content.to_s
